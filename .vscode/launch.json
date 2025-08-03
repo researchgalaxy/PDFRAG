@@ -1,0 +1,15 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug Test PDF Parser",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/services/scripts/testScripts/test_pdfparser.py",
+            "console": "integratedTerminal",
+            "envFile": "${workspaceFolder}/.env",
+            "cwd": "${workspaceFolder}",
+            "justMyCode": false
+        }
+    ]
+}
